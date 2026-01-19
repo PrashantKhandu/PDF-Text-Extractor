@@ -1,0 +1,9 @@
+### Python libraries
+
+Tesseract
+pdfplumber
+camelot-py
+tabula-py
+pandas
+PyPDF2
+pymongo
